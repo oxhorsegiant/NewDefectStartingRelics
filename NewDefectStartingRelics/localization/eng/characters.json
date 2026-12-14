@@ -1,0 +1,21 @@
+{
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.aromaPrinciple": "[sine][blue]A clean template is ready for a new run.[/blue][/sine]",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.banter.alive.endTurnPing": "Turn complete.",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.banter.dead.endTurnPing": "I am out for now.",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.cardsModifierDescription": "Template Character cards can now appear in rewards and shops.",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.cardsModifierTitle": "Template Cards",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.defeatMessage": "The template still needs a little tuning.",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.description": "A sample character used to verify the RitsuLib template project.\nReplace this text with your own character concept after copying the template.",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.eventDeathPrevention": "Template Character keeps going.",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.flavor": "A clean template waiting to become a new adventure.",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.goldMonologue": "This gold is enough to start testing.",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.possessiveAdjective": "their",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.pronounObject": "them",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.pronounPossessive": "theirs",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.pronounSubject": "they",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.selectMessage": "Template Character is ready.",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.title": "Template Character",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.titleObject": "Template Character",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.unlockText": "Complete a run as [pink]{Prerequisite}[/pink] to unlock this character.",
+  "NEW_DEFECT_STARTING_RELICS_CHARACTER_NEW_DEFECT_STARTING_RELICS_CHARACTER.victoryMessage": "Template verification complete."
+}
